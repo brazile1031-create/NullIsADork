@@ -18,4 +18,4 @@ ENV DORKER_BOT_TOKEN=""
 ENV DORKER_CHAT_ID=""
 
 # Default command
-CMD ["python", "dorker.py", "--config", "/data/config.json"]
+CMD ["python3", "main_v3.py"], "--config", "/data/config.json"]
