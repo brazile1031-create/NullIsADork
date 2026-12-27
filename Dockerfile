@@ -21,4 +21,4 @@ ENV DORKER_CHAT_ID=""
 VOLUME ["/data"]
 
 # Default command
-CMD ["python", "dorker.py", "--config", "/data/config.json"]
+CMD ["python", "main_v3.py", "--config", "/data/config.json"]
