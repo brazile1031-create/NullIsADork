@@ -17,8 +17,5 @@ ENV PYTHONUNBUFFERED=1
 ENV DORKER_BOT_TOKEN=""
 ENV DORKER_CHAT_ID=""
 
-# Data persistence
-VOLUME ["/data"]
-
 # Default command
 CMD ["python", "dorker.py", "--config", "/data/config.json"]
